@@ -1,0 +1,28 @@
+{
+  "name": "check",
+  "version": "1.0.0",
+  "description": "Codedays",
+  "homepage": "https://github.com/Jerry00261/node-check#readme",
+  "bugs": {
+    "url": "https://github.com/Jerry00261/node-check/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jerry00261/node-check.git"
+  },
+  "license": "ISC",
+  "author": "Jerry Barillas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index",
+    "dev": "nodemon index"
+  },
+  "dependencies": {
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
